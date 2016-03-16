@@ -1,5 +1,3 @@
-Welcome to the arduino wiki!
-
 Zajęcia 4. Kontrola RC robota poprzez Arduino.
 
 Sat układu L293D używanego w projekcie:
